@@ -39,3 +39,7 @@ Four Claude skills in Swedish for leaders of a digital discovery and engagement 
 ## Licens
 
 MIT, se [LICENSE](LICENSE).
+
+## Gillar du det här?
+
+Ge repot en ⭐ så hittar fler det, och följ mig här på GitHub för fler AI-skills och verktyg för marknadsteam.
