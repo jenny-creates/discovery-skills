@@ -1,5 +1,7 @@
 # Discovery-skills
 
+> 🇬🇧 **In English:** Four Claude skills (in Swedish) for leaders of digital discovery: roadmap prioritisation, the customer journey from search to purchase, search and AI visibility, and a status report for leadership. [English summary below](#in-english).
+
 Fyra skills för Claude för dig som leder ett digitalt område med ansvar för hur kunder hittar, utforskar och väljer produkter online: sök, navigering, inspiration, rekommendationer och vägen till köp.
 
 En skill är en instruktion som lär en AI-assistent ett arbetssätt, så att du och teamet får samma kvalitet varje gång i stället för att var och en skriver egna prompter.
